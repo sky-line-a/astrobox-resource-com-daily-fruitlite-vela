@@ -1,0 +1,96 @@
+{
+  "item": {
+    "id": "com.daily.fruitlite.vela",
+    "restype": "quick_app",
+    "name": "今天吃啥果",
+    "description": "苹果与香蕉每日智能轮换提醒，再也不纠结「昨天吃了哪个、今天该吃哪个」。\n核心特性：\n1. 每日智能交替推荐苹果/香蕉，支持随时自由改选今日实际吃的水果。\n2. 打卡后立刻展示「明天记得吃」大字预告卡片，次日抬腕一眼清晰。\n3. 内置连续打卡天数（Streak）统计与近 7 天吃果记录，助力养成规律饮食习惯。\n4. 纯黑 AMOLED 省电大字界面，永久免费、完全离线运行。",
+    "preview": [
+      "media/preview-1.png",
+      "media/cover.png"
+    ],
+    "icon": "media/icon.png",
+    "cover": "media/cover.png",
+    "author": [
+      {
+        "name": "sky-line-a",
+        "bindABAccount": false
+      }
+    ]
+  },
+  "links": [
+    {
+      "title": "发布仓库与校验信息",
+      "url": "https://github.com/sky-line-a/band-habit-releases",
+      "icon": "github-logo"
+    }
+  ],
+  "downloads": {
+    "xmb9": {
+      "version": "1.0.0",
+      "file_name": "downloads/com.daily.fruitlite.vela.release.1.0.0.rpk",
+      "versionCode": 1,
+      "updatelogs": [
+        {
+          "version": "1.0.0",
+          "content": "v1.0.0 首发：苹果/香蕉交替推荐、明日预告大卡片、连续打卡 Streak 与 7 天记录。"
+        }
+      ]
+    },
+    "xmb9p": {
+      "version": "1.0.0",
+      "file_name": "downloads/com.daily.fruitlite.vela.release.1.0.0.rpk",
+      "versionCode": 1,
+      "updatelogs": [
+        {
+          "version": "1.0.0",
+          "content": "v1.0.0 首发：苹果/香蕉交替推荐、明日预告大卡片、连续打卡 Streak 与 7 天记录。"
+        }
+      ]
+    },
+    "xmb10": {
+      "version": "1.0.0",
+      "file_name": "downloads/com.daily.fruitlite.vela.release.1.0.0.rpk",
+      "versionCode": 1,
+      "updatelogs": [
+        {
+          "version": "1.0.0",
+          "content": "v1.0.0 首发：苹果/香蕉交替推荐、明日预告大卡片、连续打卡 Streak 与 7 天记录。"
+        }
+      ]
+    },
+    "xmb10nfc": {
+      "version": "1.0.0",
+      "file_name": "downloads/com.daily.fruitlite.vela.release.1.0.0.rpk",
+      "versionCode": 1,
+      "updatelogs": [
+        {
+          "version": "1.0.0",
+          "content": "v1.0.0 首发：苹果/香蕉交替推荐、明日预告大卡片、连续打卡 Streak 与 7 天记录。"
+        }
+      ]
+    },
+    "xmws3": {
+      "version": "1.0.0",
+      "file_name": "downloads/com.daily.fruitlite.vela.release.1.0.0.rpk",
+      "versionCode": 1,
+      "updatelogs": [
+        {
+          "version": "1.0.0",
+          "content": "v1.0.0 首发：苹果/香蕉交替推荐、明日预告大卡片、连续打卡 Streak 与 7 天记录。"
+        }
+      ]
+    },
+    "xmws4": {
+      "version": "1.0.0",
+      "file_name": "downloads/com.daily.fruitlite.vela.release.1.0.0.rpk",
+      "versionCode": 1,
+      "updatelogs": [
+        {
+          "version": "1.0.0",
+          "content": "v1.0.0 首发：苹果/香蕉交替推荐、明日预告大卡片、连续打卡 Streak 与 7 天记录。"
+        }
+      ]
+    }
+  },
+  "ext": {}
+}
