@@ -1,4 +1,4 @@
-# 今天吃啥果 (`com.daily.fruitlite.vela`)
+# 今天吃啥果 (`com.skyline.fruitlite`)
 
 AstroBox 社区源资源发布仓库。
 
